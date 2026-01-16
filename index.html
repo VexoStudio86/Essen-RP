@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>ESSEN RP | Emergency Emden</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Hintergrund -->
+<div class="background-text">
+  <span class="essen">ESSEN</span>
+  <span class="sub">Essen RP · Emergency Emden</span>
+</div>
+
+<!-- Navigation -->
+<header>
+  <div class="logo">ESSEN RP</div>
+  <nav>
+    <a href="#home">Start</a>
+    <a href="#about">Über Uns</a>
+    <a href="#apply">Bewerben</a>
+    <a href="#admin">Admin</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section id="home" class="hero glass">
+  <h1>Willkommen bei Essen RP</h1>
+  <p>Modernes, realistisches Roblox Roleplay – Notruf Emden</p>
+  <button class="primary" onclick="scrollToApply()">Jetzt bewerben</button>
+</section>
+
+<section id="about" class="glass big">
+  <h2>Willkommen in der Stadt Essen</h2>
+
+  <p>
+    Essen RP ist mehr als nur ein Roblox-Server – es ist eine lebendige Stadt.
+    Jeder Einsatz, jede Entscheidung und jede Begegnung zählt.
+    Unser Ziel ist es, ein realistisches, faires und gleichzeitig unterhaltsames
+    Roleplay-Erlebnis zu schaffen.
+  </p>
+
+  <p>
+    Bei uns findest du keine leeren Versprechen, sondern echtes Teamwork,
+    strukturierte Abläufe und eine Community, die zusammenhält.
+    Egal ob Polizei, Rettungsdienst, Verwaltung oder Zivilist –
+    <strong>du bist ein Teil der Geschichte von Essen.</strong>
+  </p>
+
+  <p class="owners">
+    Geleitet von <strong>Razmik & Frija</strong> – mit Leidenschaft, Herz und Vision.
+  </p>
+</section>
+
+
+<!-- Bewerbung -->
+<section id="apply" class="glass big">
+  <h2>Bewerbung</h2>
+
+  <form action="https://formspree.io/f/mqeeagay" method="POST">
+    <input type="email" name="email" placeholder="E-Mail" required>
+    <input type="text" name="roblox" placeholder="Roblox @Name" required>
+    <textarea name="message" placeholder="Deine Bewerbung" required></textarea>
+
+    <input type="text" name="_gotcha" style="display:none">
+    <button class="primary" type="submit">Bewerbung absenden</button>
+  </form>
+</section>
+
+<section class="glass big">
+  <h2>📢 Aktuelle Ankündigung</h2>
+
+  <div id="latestAnnouncement" class="announcement">
+    <p>Noch keine Ankündigung vorhanden.</p>
+  </div>
+
+  <a href="announcements.html" class="more-link">
+    Mehr Ankündigungen ansehen →
+  </a>
+</section>
+
+
+<!-- Admin -->
+<section id="admin" class="admin-section">
+  <div class="admin-box">
+    <h2>Admin Zugriff</h2>
+    <input type="password" id="adminCode" placeholder="Admin-Code">
+    <button class="admin-btn" onclick="checkAdmin()">Admin Login</button>
+    <p id="adminMsg"></p>
+  </div>
+</section>
+
+<footer>
+  © 2026 ESSEN RP · Emergency Emden
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
